@@ -43,9 +43,12 @@ body {
 .admin-dropdown {
     position: relative;
     display: inline-block;
+    align-self: flex-start;
 }
 
 .nav-link-admin {
+    margin-top: 14px;
+    display: block;
     background: none;
     border: none;
     color: white;
@@ -57,8 +60,6 @@ body {
 
 .dropdown-login {
     display: none;
-    position: absolute;
-    right: 0;
     top: 100%;
     margin-top: 10px;
     background-color: #1e1e1e;
