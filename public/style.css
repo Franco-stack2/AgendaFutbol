@@ -1,0 +1,482 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(235, 235, 235);
+    color: #333;
+}
+
+.navbar {
+    background-color: rgb(26, 25, 24);
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    height: 80px;
+}
+
+.navbar h2 {
+    color: rgb(3, 147, 214);
+    font-family: 'Gill Sans';
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: blue;
+}
+.admin-dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.nav-link-admin {
+    background: none;
+    border: none;
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+
+.dropdown-login {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: 100%;
+    margin-top: 10px;
+    background-color: #1e1e1e;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    width: 220px;
+   
+}
+
+
+.dropdown-login.activo {
+    display: block;
+}
+
+.dropdown-login input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    border: 1px solid #444;
+    box-sizing: border-box;
+}
+
+.dropdown-login button {
+    width: 100%;
+    padding: 8px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+
+}
+
+#mensajeLoginDropdown {
+    color: #ff6b6b;
+    font-size: 12px;
+    margin-top: 8px;
+    margin-bottom: 0;
+}
+
+.bienvenida {
+    text-align: center;
+    max-width: 700px;
+    margin: 40px auto;
+    line-height: 1.6;
+}
+
+.canchas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 160px;
+    justify-content: center;
+    margin-bottom: 70px;
+}
+
+.cancha {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    background-color: white;
+    text-align: center;
+    padding: 20px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    border: 1px solid #d0d7de;
+    margin: 4px;
+    gap: 15px;
+    width: 450px;
+}
+
+.cancha img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+
+.horarioCancha {
+    background-color: rgb(58, 58, 173);
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.disponibilidadReservas {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: stretch;
+    justify-content: center;
+    gap: 120px;
+   
+}
+
+.bloqueDisponibilidad,
+#ModuloReservas {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 0 1 400px;
+    max-width: 400px;
+}
+
+.reserva,
+#ModuloReservas h2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    height: 75px;
+    align-self: stretch;
+    max-width: 400px;
+    margin: 0 0 15px;
+    padding: 8px;
+}
+
+.disponibilidad {
+    display: flex;
+    flex-direction: column;
+    background-color: #fffdf7;
+    padding: 20px;
+    align-self: stretch;
+    max-height: 301px;
+    border-radius: 8px;
+    box-sizing: border-box;
+    flex: 1;
+}
+
+.disponibilidad label {
+  display: block;
+    margin-top: 10px;
+
+}
+
+
+.disponibilidad input,
+.disponibilidad select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+
+#consultarDisponibilidad,#reservasBtn {
+    width: 100%;
+    margin-top: auto;
+    align-self: stretch;
+}
+
+#resultadoDisponibilidad {
+    min-height: 1em;
+    margin: 10px 0 0;
+}
+
+.disponibilidad button {
+    margin-top: auto;
+    padding: 10px;
+    background-color: #17324d;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+.disponibilidad button:hover {
+    background-color: #315b7d;
+}
+
+
+.reservas{
+    background-color: #fffdf7;
+    padding: 20px;
+    align-self: stretch;
+    max-height: 400px;
+    border-radius: 8px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+
+}
+
+.reservas label {
+  display: block;
+    margin-top: 10px;
+
+}
+
+
+.reservas input,
+.reservas select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+
+.reservas button {
+  
+    padding: 10px;
+    background-color: #17324d;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+.reservas button:hover {
+    background-color: #315b7d;
+}
+
+
+
+/* Modulo 3 - Resultados y Administracion */
+
+#resultados {
+    padding: 30px;
+  
+}
+
+#resultados h2 {
+    text-align: center;
+    color: #17324d;
+}
+
+.resultado {
+    background-color: white;
+  
+    margin: 15px;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.resultado h3 {
+    color: #17324d;
+}
+
+
+#administracion {
+    padding: 30px;
+  
+}
+
+#titulo1 {
+    text-align: center;
+    padding: 15px;
+    margin: 20px;
+}
+
+#titulo2 {
+    text-align: center;
+    padding: 15px;
+    margin: 20px;
+}
+
+#administracion h2 {
+    text-align: center;
+    color: #17324d;
+}
+
+#administracion form {
+    background-color: #fffdf7;
+    padding: 20px;
+    max-width: 500px;
+    margin: 20px auto;
+    border-radius: 8px;
+}
+
+#administracion label {
+    display: block;
+    margin-top: 10px;
+}
+
+#administracion input,
+#administracion select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+#administracion button {
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #17324d;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+#mostrarReservas {
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #17324d;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#administracion button:hover {
+    background-color: #315b7d;
+}
+
+#mostrarReservas:hover {
+    background-color: #315b7d;
+}
+
+#mensajeResultado {
+    text-align: center;
+}
+
+
+
+
+#listaReservasAdmin {
+      background-color: white;
+  
+    margin: 15px;
+    margin-left: 50px;
+    margin-right: 50px;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+#reservasAdmin{
+    text-align: center;
+}
+
+#contacto h2 {
+    text-align: center;
+    color: #17324d;
+}
+
+
+.formularioContacto{
+ background-color: #fffdf7;
+    padding: 20px;
+    max-width: 500px;
+    margin: 20px auto;
+    border-radius: 8px;
+
+}
+
+.formularioContacto label {
+  display: block;
+    margin-top: 10px;
+
+}
+
+
+.formularioContacto input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+
+.formularioContacto button {
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #17324d;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+.formularioContacto button:hover {
+    background-color: #315b7d;
+}
+
+#mensaje {
+    min-height: 1.5em;
+    margin: 10px 0;
+    color: #17324d;
+    font-weight: bold;
+    text-align: center;
+}
+
+
+footer {
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 20px;
+
+    background-color: #222;
+
+    color: white;
+}
+
+/* que sea responsive */
+
+
+@media (max-width: 700px) {
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+        height: auto;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .canchas {
+        gap: 24px;
+        padding: 0 16px;
+    }
+
+    .cancha {
+        width: 100%;
+    }
+}

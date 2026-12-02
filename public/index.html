@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+
+    <title>AgendaFutbol</title>
+</head>
+
+<body>
+
+  
+    <header>
+   <nav class="navbar">
+
+        <h2>AgendaFutbol</h2>
+
+        <div class="nav-links">
+
+            <a href="#">Inicio</a>
+
+            <a href="#">Canchas</a>
+
+            <a href="#">Reservas</a>
+   
+            <a href="#">Contacto</a>
+
+            </a>
+
+      
+        </div>
+        <div class="admin-dropdown">
+    <button type="button" id="btnToggleAdmin" class="nav-link-admin">
+        Ingresa como administrador
+    </button>
+
+
+    <div id="menuLoginAdmin" class="dropdown-login">
+        <form id="formLoginDropdown">
+            <input type="text" id="adminUser" placeholder="Usuario" required>
+            <input type="password" id="adminPass" placeholder="Contraseña" required>
+            <button type="submit">Entrar</button>
+            <p id="mensajeLoginDropdown"></p>
+        </form>
+    </div>
+       </div>
+
+    </nav>
+    </header>
+    <main>
+
+        <section class="bienvenida">
+
+            
+            <h2>
+                Bienvenido a AgendaFutbol
+            </h2>
+            <p>
+                Encuentra la cancha ideal para tu próximo partido.
+                Consulta los horarios disponibles, conoce las opciones de juego
+                y organiza tus encuentros deportivos de manera facil y rapida.
+            </p>
+        </section>
+
+        <div class="canchas">
+
+            <article class="cancha"> 
+                <h3>Cancha 1</h3>
+          
+                    <img src="img/cancha.jpg" >
+               
+                <p>
+                    Tipo: Futbol 11
+                    Superficie: Césped sintético
+                    Capacidad: 11 jugadores por equipo
+                </p>
+
+             
+                <h3>Horarios Disponibles</h3>
+                <label for="horarioCancha1">Selecciona un horario:</label>
+
+                <select class="horarioCancha" id="horarioCancha1" name="horarioCancha1">
+                    <option value="">Seleccionar horario</option>
+                    <option value="08:00">8:00 a. m.</option>
+                    <option value="10:00">10:00 a. m.</option>
+                    <option value="2:00">2:00 p. m.</option>
+                    <option value="4:00">4:00 p. m.</option>
+                    <option value="6:00">6:00 p. m.</option>
+                    <option value="8:00">8:00 p. m</option>
+                </select>
+           
+
+            </article>
+
+            <article class="cancha">
+                <h3>Cancha 2</h3>
+                    <img src="img/Fut5.webp">
+              
+                <p>
+                    Tipo: Futbol 5
+                    Superficie: Césped sintético
+                    Capacidad: 5 jugadores por equipo
+                </p>
+
+                <h3>Horarios Disponibles</h3>
+                <label for="horarioCancha2">Selecciona un horario:</label>
+
+                <select class="horarioCancha" id="horarioCancha2" name="horarioCancha2">
+                    <option value="">Seleccionar horario</option>
+                    <option value="08:00">8:00 a. m.</option>
+                    <option value="12:00">12:00 m. d.</option>
+                    <option value="3:00">3:00 p. m.</option>
+                    <option value="7:00">7:00 p. m.</option>
+                    <option value="9:00">9:00 p. m</option>
+                </select>
+
+            </article>
+
+            <article class="cancha">
+                <h3>Cancha 3</h3>
+                    <img src="img/futsala.jpg" >
+              
+                <p>
+                    Tipo: FutbolSala
+                    Superficie: Césped concreto
+                    Capacidad: 5 jugadores por equipo
+                </p>
+
+                <h3>Horarios Disponibles</h3>
+                <label for="horarioCancha3">Selecciona un horario:</label>
+
+                <select class="horarioCancha" id="horarioCancha3" name="horarioCancha3">
+                    <option value="">Seleccionar horario</option>
+                    <option value="09:00">9:00 a. m.</option>
+                    <option value="2:00">2:00 p. m.</option>
+                    <option value="4:00">4:00 p. m.</option>
+                    <option value="6:00">6:00 p. m.</option>
+                </select>
+
+            </article>
+       
+    </div>
+
+    <div class="disponibilidadReservas">
+        <section class="bloqueDisponibilidad">
+            <div class="reserva">
+            <h2>Disponibilidad</h2>
+         
+     
+
+            </div>
+              <form class="disponibilidad">
+                <label for="canchaDisponibilidad">Selecciona una cancha:</label>
+                <select id="canchaDisponibilidad">
+                    <option value="">Seleccione una cancha</option>
+          
+                </select>
+
+                <label for="fechaDisponibilidad">Selecciona una fecha:</label>
+                <input type="date" id="fechaDisponibilidad">
+
+                <p id="resultadoDisponibilidad" aria-live="polite"></p>
+                <button type="submit" id="consultarDisponibilidad">
+                    Consultar disponibilidad
+                </button>
+            </form>
+        </section>
+       
+
+        <section id="ModuloReservas">
+            <h2>Reservas</h2>
+            <form class="reservas">
+                <label for="cancha">Selecciona una cancha:</label>
+                <select name="cancha" id="cancha">
+                    <option value="">Elija una cancha</option>
+                </select>
+                <label for="fecha">Fecha de la reserva</label>
+                <input type="date" id="fecha" name="fecha">
+                <button type="submit" id="reservasBtn">Reservar</button>
+            </form>
+
+        </section>
+
+        </div>
+
+        <section id="resultados">
+            <h2>Resultados de partidos</h2>
+            <p>Consulta los resultados de partidos realizados anteriormente.</p>
+            <div id="listaResultados"></div>
+        </section>
+
+        <div id="reservasAdmin">
+            <h3>Reservas realizadas</h3>
+        </div>
+        <button type="button" id="mostrarReservas">Mostrar reservas</button>
+        <div id="listaReservasAdmin">
+            <p>Presione el botón para consultar las reservas realizadas.</p>
+        </div>
+
+        <section id="contacto">
+
+              <h2>Comuniquese con nosotros</h2>
+
+            <form class="formularioContacto">
+
+              
+
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" placeholder="Escribe tu nombre" required>
+
+                <label for="correo">Correo electrónico:</label>
+                <input type="email" id="correo" placeholder="Escribe tu correo" required>
+
+                <label for="fechaContacto">Fecha:</label>
+                <input type="date" id="fechaContacto" placeholder="Fecha" required>
+
+                <label for="comentario">Comentario:</label>
+                <input type="text" id="comentario" placeholder="Motivo de contacto" required>
+
+                <button type="submit">Enviar</button>
+
+            </form>
+
+            <p id="mensaje"></p>
+        </section>
+    </main>
+
+
+    <footer>
+        <p>AgendaFutbol, 2026. Todos los derechos reservados.</p>
+    </footer>
+
+
+</body>
+
+</html>
